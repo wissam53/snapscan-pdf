@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome layer for Android 13+ themed icons: document glyph only,
+     alpha shapes the silhouette, color is ignored by the system. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,26 L60,26 L68,34 L68,76 Q68,80 64,80 L44,80 Q40,80 40,76 L40,30 Q40,26 44,26 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,41 L61,41 Q62,41 62,42 L62,44 Q62,45 61,45 L45,45 Q44,45 44,44 L44,42 Q44,41 45,41 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,53 L57,53 Q58,53 58,54 L58,56 Q58,57 57,57 L45,57 Q44,57 44,56 L44,54 Q44,53 45,53 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,64 L66,64 Q68,64 68,66 L68,69 Q68,71 66,71 L42,71 Q40,71 40,69 L40,66 Q40,64 42,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,71 L66,71 L63,78 Z" />
+</vector>

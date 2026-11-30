@@ -1,0 +1,9 @@
+# Secrets — never commit
+keystore.properties
+*.keystore
+*.jks
+
+# Build output
+build/
+.gradle/
+local.properties

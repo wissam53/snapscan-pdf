@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B5E20"/>
+      <stop offset="0.55" stop-color="#2E7D32"/>
+      <stop offset="1" stop-color="#43A047"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="500" fill="url(#bg)"/>
+
+  <!-- decorative scan lines -->
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="3">
+    <line x1="0" y1="120" x2="1024" y2="120"/>
+    <line x1="0" y1="240" x2="1024" y2="240"/>
+    <line x1="0" y1="360" x2="1024" y2="360"/>
+  </g>
+
+  <!-- app icon, left -->
+  <g transform="translate(90,95) scale(2.87)">
+    <rect x="0" y="0" width="108" height="108" rx="24" fill="#FFFFFF" opacity="0.12"/>
+    <path fill="#FFFFFF" d="M44,26 L60,26 L68,34 L68,76 Q68,80 64,80 L44,80 Q40,80 40,76 L40,30 Q40,26 44,26 Z"/>
+    <path fill="#C8E6C9" d="M60,26 L68,34 L60,34 Z"/>
+    <path fill="#4C6B57" d="M45,41 L61,41 Q62,41 62,42 L62,44 Q62,45 61,45 L45,45 Q44,45 44,44 L44,42 Q44,41 45,41 Z"/>
+    <path fill="#4C6B57" d="M45,53 L57,53 Q58,53 58,54 L58,56 Q58,57 57,57 L45,57 Q44,57 44,56 L44,54 Q44,53 45,53 Z"/>
+    <path fill="#2E7D32" d="M42,64 L66,64 Q68,64 68,66 L68,69 Q68,71 66,71 L42,71 Q40,71 40,69 L40,66 Q40,64 42,64 Z"/>
+    <path fill="#2E7D32" d="M60,71 L66,71 L63,78 Z"/>
+  </g>
+
+  <!-- text, right -->
+  <text x="430" y="215" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">SnapScan PDF</text>
+  <text x="432" y="280" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#DCEDC8">Scan. Enhance. Share.</text>
+  <text x="432" y="345" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B9D6B0">Private document scanner — no uploads, no ads</text>
+</svg>
